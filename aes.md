@@ -44,7 +44,7 @@ O capítulo apresenta três tipos de subdomínios:
 
 A figura abaixo ilustra como os três tipos de subdomínio se posicionam em relação a dois eixos: **diferenciação de negócio** (o quanto aquilo é fonte de vantagem competitiva) e **complexidade da lógica** (o quanto aquela lógica exige modelagem sofisticada).
 
-![Matriz de diferenciação de negócio x complexidade da lógica, mostrando Core domain no canto de alta diferenciação e alta complexidade, Supporting subdomain em posição intermediária de baixa diferenciação, e Generic subdomain com baixa diferenciação e menor complexidade](matriz-subdominios.svg)
+![Matriz de diferenciação de negócio x complexidade da lógica, mostrando Core domain no canto de alta diferenciação e alta complexidade, Supporting subdomain em posição intermediária de baixa diferenciação, e Generic subdomain com baixa diferenciação e menor complexidade](/images/matriz-subdominios.svg)
 
 Quanto mais um subdomínio se aproxima do canto superior direito (alta diferenciação + alta complexidade), maior o retorno de investir em um modelo de domínio rico e em uma equipe dedicada — esse é o território do Core Domain. Os subdomínios de apoio e genéricos, por ficarem mais à esquerda e mais abaixo, pedem soluções mais simples ou prontas.
 
