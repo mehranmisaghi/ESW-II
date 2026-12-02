@@ -1,0 +1,32 @@
+<svg width="680" height="520" viewBox="0 0 680 520" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Matriz de diferenciação de negócio versus complexidade da lógica de domínio</title>
+<desc>Gráfico de dispersão com dois eixos: diferenciação de negócio (vertical) e complexidade da lógica (horizontal). Core domain aparece com alta diferenciação e alta complexidade. Supporting subdomain aparece com baixa diferenciação e complexidade média. Generic subdomain aparece com baixa diferenciação e baixa a média complexidade.</desc>
+<rect x="0" y="0" width="680" height="520" fill="#ffffff"/>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#3d3d3a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+
+<line x1="100" y1="60" x2="100" y2="420" stroke="#3d3d3a" stroke-width="1" marker-end="url(#arrow)"/>
+<line x1="100" y1="420" x2="600" y2="420" stroke="#3d3d3a" stroke-width="1" marker-end="url(#arrow)"/>
+
+<text x="100" y="40" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#0b0b0b">Diferenciação de negócio</text>
+<text x="580" y="450" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="500" fill="#0b0b0b">Complexidade da lógica</text>
+<text x="90" y="70" text-anchor="end" font-family="sans-serif" font-size="12" fill="#52514e">Alta</text>
+<text x="90" y="415" text-anchor="end" font-family="sans-serif" font-size="12" fill="#52514e">Baixa</text>
+<text x="110" y="440" font-family="sans-serif" font-size="12" fill="#52514e">Baixa</text>
+<text x="590" y="440" text-anchor="end" font-family="sans-serif" font-size="12" fill="#52514e">Alta</text>
+
+<circle cx="480" cy="120" r="46" fill="#F5C4B3" stroke="#993C1D" stroke-width="0.5"/>
+<text x="480" y="112" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#4A1B0C">Core domain</text>
+<text x="480" y="130" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#712B13">Vantagem competitiva</text>
+
+<circle cx="330" cy="330" r="42" fill="#FAC775" stroke="#854F0B" stroke-width="0.5"/>
+<text x="330" y="324" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#412402">Supporting</text>
+<text x="330" y="342" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#633806">Apoio ao negócio</text>
+
+<circle cx="200" cy="370" r="40" fill="#D3D1C7" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="200" y="364" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Generic</text>
+<text x="200" y="382" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#444441">Comprar pronto</text>
+
+<text x="340" y="490" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#52514e">Quanto mais à direita e mais alto, maior o investimento de modelagem que compensa</text>
+</svg>
