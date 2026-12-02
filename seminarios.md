@@ -74,13 +74,8 @@ H --> H1[Sugestoes futuras]
 I --> I1[Qual IA]
 I --> I2[Prompt utilizado]
 ```
-## Apresentações no dia 18/06
-- [Heloísa, Mirella, Guilherme e Maurício - Ética na Engenharia de Software](https://mehranmisaghi.github.io/ESW-I/seminarios/etica.pdf)
-- [Hugo, Vitor, Kelvin e Thiago - Modelos, Requisitos](https://canva.link/ggo5uwr664fgsnd)
+## Apresentações no dia 08/12
 
-## Apresentações no dia 30/06
-- [Luis, José e Leonardo - Modelos e Processos](https://mehranmisaghi.github.io/ESW-I/seminarios/modelos.pdf)
-- [Henrique, Paulo e Tomas - Métodos Ágeis](https://canva.link/sotweou6djqq309)
-- [Arthur Israel, Brunno, Carlos e Felipe - Métodos Ágeis](https://mehranmisaghi.github.io/ESW-I/seminarios/ESW.pdf)
+## Apresentações no dia 10/12
 
 ![visitantes](https://visitor-badge.laobi.icu/badge?page_id=mehranmisaghi/ESW-1.visitor-badge&left_text=Visitantes&format=true&logo=github)
