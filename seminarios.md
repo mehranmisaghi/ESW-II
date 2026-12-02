@@ -12,7 +12,7 @@ permalink: seminarios.md
 | 08 e 10/12 | Apresentação de Seminários |
 --- 
 # Detalhamento de Seminários
-- [Detalhamento e orientações necessárias](https://canva.link/oicbpm0q93c46ce)
+- [Detalhamento e orientações necessárias](https://canva.link/061mcqax2e7sgy8)
 
 ## Grupos e Temas escolhidos
 
